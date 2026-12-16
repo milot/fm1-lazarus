@@ -1,0 +1,8 @@
+FM1 Recovery (Flipper Zero app) - unmodified copy
+Author:   merthsoft
+Upstream: https://github.com/merthsoft/flipper-fm1-recovery
+Commit:   df88b862a4794855f792fed529629a255cba0a0e
+License:  Unlicense (see LICENSE)
+Its ROM key timing follows FM-1 Transporter by Leo Kuroshita (kurogedelic), https://github.com/kurogedelic/FM-1-transporter
+fm1_lazarus.py builds this source on your own machine; no binary is shipped.
+Build by hand:  pip install ufbt && ufbt update --hw-target=f7 --url=<SDK zip for your firmware> && ufbt
